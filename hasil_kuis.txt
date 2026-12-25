@@ -1,0 +1,8 @@
+Kholid,100
+Kholid,100
+Kholid,100
+Cb,40
+Kholid01,60
+Kholid01,40
+Kholid,60
+Kholid,80

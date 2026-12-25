@@ -1,0 +1,53 @@
+=== Transaksi ===
+Ban x2 @ Rp 250,000 = Rp 250,002Goreng x5 @ Rp 2,000 = Rp 2,005Total Akhir: Rp 226,806
+
+=== Transaksi ===
+P x4000 @ Rp 100 = Rp 4,100Valo x50 @ Rp 2,000 = Rp 2,050Y x10 @ Rp 500 = Rp 510Total Akhir: Rp 6,660
+
+=== Transaksi ===
+2 x3 @ Rp 100 = Rp 300
+3 x20 @ Rp 1,200 = Rp 24,000
+Total Akhir: Rp 24,300
+
+=== Transaksi ===
+R x20 @ Rp 3,000 = Rp 60,000
+P x3 @ Rp 5,000 = Rp 15,000
+Y x3 @ Rp 2,000 = Rp 6,000
+Total Akhir: Rp 72,900
+
+=== Transaksi ===
+2 x2 @ Rp 2 = Rp 4
+2 x2 @ Rp 2 = Rp 4
+Total Akhir: Rp 8
+
+=== Transaksi ===
+2 x3 @ Rp 3 = Rp 9
+3 x3 @ Rp 3 = Rp 9
+3 x3 @ Rp 3 = Rp 9
+Total Akhir: Rp 27
+
+=== Transaksi ===
+3 x3 @ Rp 3 = Rp 9
+3 x3 @ Rp 3 = Rp 9
+3 x3 @ Rp 3 = Rp 9
+3 x3 @ Rp 3 = Rp 9
+Total Akhir: Rp 36
+
+=== Transaksi ===
+3 x3 @ Rp 3 = Rp 9
+3 x3 @ Rp 3 = Rp 9
+3 x3 @ Rp 3 = Rp 9
+3 x3 @ Rp 3 = Rp 9
+Total Akhir: Rp 36
+
+=== Transaksi ===
+A x1 @ Rp 1 = Rp 1
+B x2 @ Rp 2 = Rp 4
+A x3 @ Rp 3 = Rp 9
+B x4 @ Rp 4 = Rp 16
+Total Akhir: Rp 30
+
+=== Transaksi ===
+P x2 @ Rp 10 = Rp 20
+Total Akhir: Rp 20
+
